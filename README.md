@@ -23,4 +23,4 @@ I build asynchronous backend APIs with Python, focusing on clean architecture, r
 ![Alembic](https://img.shields.io/badge/Alembic-666666)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 
-**Get in touch:** [![Email](https://img.shields.io/badge/Email-555555?logo=maildotru&logoColor=white)](mailto:timadarkov@vk.com)
+**Get in touch:** [![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=white)](mailto:timofeybaklanov111@gmail.com)
